@@ -44,7 +44,8 @@ INSTALLED_APPS = [
     'guest',
     'reservation',
     'room',
-    'auth_app',
+'auth_app',
+]
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
